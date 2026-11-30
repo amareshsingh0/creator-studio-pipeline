@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Creator Studio Pipeline</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Privacy Policy</h1>
+      <p class="muted">Effective date: November 30, 2026 &middot; Creator Studio Pipeline</p>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="data-deletion.html">Data Deletion</a>
+      </nav>
+    </header>
+
+    <section class="card">
+      <div class="notice">
+        <strong>YouTube API Services Notice:</strong> Creator Studio Pipeline uses <strong>YouTube API Services</strong>.
+        By using this API Client, you agree to be bound by the
+        <a href="https://www.youtube.com/t/terms" rel="noopener noreferrer">YouTube Terms of Service</a>,
+        and data accessed through YouTube API Services is governed by the
+        <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a>.
+      </div>
+
+      <h2>1. Operator Information</h2>
+      <p>
+        Creator Studio Pipeline is operated by <strong>Amaresh Singh</strong> (Sole Proprietor / Individual Creator Studio, India)
+        strictly as an internal operational tool for managing owned YouTube channels and connected Meta (Facebook / Instagram) brand profiles.
+        For any privacy inquiries, contact <a href="mailto:amareshsingh2005@gmail.com">amareshsingh2005@gmail.com</a>.
+      </p>
+
+      <h2>2. Information Accessed and Collected</h2>
+      <p>
+        This tool is used exclusively with OAuth 2.0 credentials authorized by the channel owner for our own channels. It does not offer
+        public accounts or collect personal data from external end-users. Specifically, the client accesses:
+      </p>
+      <ul>
+        <li><strong>YouTube Data API v3 &amp; YouTube Analytics API:</strong> Channel metadata and identifiers (<code>channels.list</code>), video upload and scheduling status (<code>videos.insert</code>, <code>videos.list</code>), custom thumbnails (<code>thumbnails.set</code>), playlist assignments (<code>playlistItems.insert</code>), closed caption tracks (<code>captions.list</code>, <code>captions.insert</code>, <code>captions.update</code>), comment threads on our own videos (<code>commentThreads.list</code>, <code>comments.insert</code>), and channel-level analytics/retention metrics.</li>
+        <li><strong>Meta / Instagram Graph API (if connected):</strong> Publishing status and aggregate engagement metrics for our own Facebook Pages and Instagram Professional accounts.</li>
+      </ul>
+
+      <h2>3. How Data Is Used</h2>
+      <ul>
+        <li>Publishing and scheduling owner-approved original videos and custom thumbnails.</li>
+        <li>Uploading and fixing accurate Hindi closed caption (<code>.srt</code>) files.</li>
+        <li>Monitoring channel analytics and audience retention to improve content quality.</li>
+        <li>Reading viewer comments on our own channels so the owner can review and approve replies.</li>
+      </ul>
+
+      <h2>4. Data Sharing and Third-Party Transfers</h2>
+      <p>
+        We do <strong>not</strong> sell, rent, trade, or transfer YouTube API data or Meta API data to third-party data brokers,
+        advertisers, or external entities. Operational metadata is accessed solely by the channel owner and automated CI workflows
+        running in private repositories controlled by the owner.
+      </p>
+
+      <h2>5. Storage, Security, Cookies, and Retention</h2>
+      <ul>
+        <li><strong>Credentials:</strong> OAuth 2.0 refresh tokens and API credentials are stored in encrypted repository secrets and exchanged in memory for short-lived access tokens only during workflow execution.</li>
+        <li><strong>Operational Records:</strong> Aggregate channel metrics, publication logs, and temporary comment review artifacts are stored in private owner-controlled repositories with restricted access and short retention windows (14-day CI artifacts; latest channel summaries refreshed daily).</li>
+        <li><strong>Device Storage &amp; Cookies:</strong> This static documentation website sets no advertising or tracking cookies. The internal API client runs headless in CI and does not place cookies on visitor browsers.</li>
+      </ul>
+
+      <h2>6. Revoking Access &amp; Requesting Data Deletion</h2>
+      <p>
+        The channel owner or any authorized account holder may revoke this client's access to Google/YouTube data at any time via the
+        <strong>Google Security Settings</strong> page:
+        <a href="https://security.google.com/settings/security/permissions" rel="noopener noreferrer">https://security.google.com/settings/security/permissions</a>.
+      </p>
+      <p>
+        To request deletion of any stored operational logs or cached metadata, follow the instructions on our
+        <a href="data-deletion.html">Data Deletion page</a> or email <a href="mailto:amareshsingh2005@gmail.com">amareshsingh2005@gmail.com</a>.
+      </p>
+    </section>
+
+    <footer>
+      Creator Studio Pipeline &middot; <a href="index.html">Home</a> &middot; <a href="terms.html">Terms of Service</a> &middot; <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a>
+    </footer>
+  </div>
+</body>
+</html>
